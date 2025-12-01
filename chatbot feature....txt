@@ -1,0 +1,17 @@
+"Analyze this Python code:"
+```python
+def add(a,b):
+return a + b
+```
+ "Check this for bugs:"
+```javascript
+const x = 10;
+if (x = 20) console.log('equal')
+```
+CSS Grid allows 2D layouts...
+```css
+.container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+}
+```
